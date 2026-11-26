@@ -1,0 +1,30 @@
+{
+  "params": {
+    "mlp": 154260,
+    "cnn": 41642
+  },
+  "clean": {
+    "mlp_val_acc": 0.4986,
+    "mlp_test_acc": 0.4902,
+    "cnn_val_acc": 0.6866,
+    "cnn_test_acc": 0.681
+  },
+  "pixel_permuted": {
+    "mlp_val_acc": 0.4898,
+    "mlp_test_acc": 0.4917,
+    "cnn_val_acc": 0.4466,
+    "cnn_test_acc": 0.4493
+  },
+  "center_occlusion_eval_on_clean_trained": {
+    "cnn_occ_acc": 0.6079,
+    "cnn_error_rate": 0.3921,
+    "cnn_mean_conf": 0.6417573787987232,
+    "cnn_mean_correct_conf": 0.7193460328972326,
+    "cnn_mean_error_conf": 0.5214662723807588,
+    "mlp_occ_acc": 0.4599,
+    "mlp_error_rate": 0.5401,
+    "mlp_mean_conf": 0.40293458192124965,
+    "mlp_mean_correct_conf": 0.4670176810286672,
+    "mlp_mean_error_conf": 0.34836724757668136
+  }
+}

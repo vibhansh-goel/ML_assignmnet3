@@ -1,0 +1,338 @@
+{
+  "q4": {
+    "representation": "DAE_z512_standardized",
+    "subset_sizes": {
+      "train": 2500,
+      "val": 1000,
+      "test": 10000
+    },
+    "q4a_sweep": [
+      {
+        "kernel": "linear",
+        "C": 0.01,
+        "train_acc": 0.4792,
+        "val_acc": 0.382,
+        "sv_fraction": 0.9432
+      },
+      {
+        "kernel": "linear",
+        "C": 0.1,
+        "train_acc": 0.5744,
+        "val_acc": 0.364,
+        "sv_fraction": 0.9152
+      },
+      {
+        "kernel": "linear",
+        "C": 1.0,
+        "train_acc": 0.7376,
+        "val_acc": 0.359,
+        "sv_fraction": 0.9044
+      },
+      {
+        "kernel": "linear",
+        "C": 10.0,
+        "train_acc": 0.9564,
+        "val_acc": 0.368,
+        "sv_fraction": 0.8916
+      },
+      {
+        "kernel": "linear",
+        "C": 100.0,
+        "train_acc": 0.9996,
+        "val_acc": 0.357,
+        "sv_fraction": 0.8864
+      },
+      {
+        "kernel": "poly",
+        "C": 0.01,
+        "train_acc": 0.2192,
+        "val_acc": 0.189,
+        "sv_fraction": 0.9992
+      },
+      {
+        "kernel": "poly",
+        "C": 0.1,
+        "train_acc": 0.3312,
+        "val_acc": 0.201,
+        "sv_fraction": 0.986
+      },
+      {
+        "kernel": "poly",
+        "C": 1.0,
+        "train_acc": 0.6684,
+        "val_acc": 0.314,
+        "sv_fraction": 0.9664
+      },
+      {
+        "kernel": "poly",
+        "C": 10.0,
+        "train_acc": 0.9252,
+        "val_acc": 0.351,
+        "sv_fraction": 0.9484
+      },
+      {
+        "kernel": "poly",
+        "C": 100.0,
+        "train_acc": 0.9948,
+        "val_acc": 0.343,
+        "sv_fraction": 0.9364
+      },
+      {
+        "kernel": "rbf",
+        "C": 0.01,
+        "train_acc": 0.376,
+        "val_acc": 0.33,
+        "sv_fraction": 1.0
+      },
+      {
+        "kernel": "rbf",
+        "C": 0.1,
+        "train_acc": 0.4084,
+        "val_acc": 0.359,
+        "sv_fraction": 0.9964
+      },
+      {
+        "kernel": "rbf",
+        "C": 1.0,
+        "train_acc": 0.71,
+        "val_acc": 0.421,
+        "sv_fraction": 0.9728
+      },
+      {
+        "kernel": "rbf",
+        "C": 10.0,
+        "train_acc": 0.9804,
+        "val_acc": 0.422,
+        "sv_fraction": 0.9764
+      },
+      {
+        "kernel": "rbf",
+        "C": 100.0,
+        "train_acc": 1.0,
+        "val_acc": 0.422,
+        "sv_fraction": 0.9776
+      }
+    ],
+    "q4a_selected": {
+      "kernel": "rbf",
+      "C": 10.0,
+      "val_acc": 0.422,
+      "test_acc": 0.4102
+    },
+    "q4b_difficult_pairs": [
+      {
+        "pair": [
+          "cat",
+          "dog"
+        ],
+        "mutual_error_count": 413,
+        "pair_support_vectors_in_train": 497,
+        "closest_test_indices": [
+          8664,
+          5773,
+          6094,
+          2923,
+          9337
+        ],
+        "closest_test_margin_scores": [
+          0.233,
+          0.2388,
+          0.243,
+          0.2477,
+          0.2529
+        ]
+      },
+      {
+        "pair": [
+          "automobile",
+          "truck"
+        ],
+        "mutual_error_count": 403,
+        "pair_support_vectors_in_train": 493,
+        "closest_test_indices": [
+          1134,
+          508,
+          2946,
+          8936,
+          7324
+        ],
+        "closest_test_margin_scores": [
+          0.2051,
+          0.2491,
+          0.2549,
+          0.2567,
+          0.2592
+        ]
+      },
+      {
+        "pair": [
+          "bird",
+          "deer"
+        ],
+        "mutual_error_count": 343,
+        "pair_support_vectors_in_train": 495,
+        "closest_test_indices": [
+          8277,
+          3139,
+          2690,
+          3119,
+          5118
+        ],
+        "closest_test_margin_scores": [
+          0.2335,
+          0.2489,
+          0.2669,
+          0.2692,
+          0.2709
+        ]
+      }
+    ],
+    "q4c_clustering": {
+      "method": "KMeans(n_clusters=10)",
+      "test_ari": 0.053910730325933416,
+      "test_nmi": 0.1069909885297428,
+      "contingency_rows_true_class_cols_cluster": [
+        [
+          14,
+          46,
+          30,
+          100,
+          114,
+          34,
+          132,
+          27,
+          182,
+          321
+        ],
+        [
+          55,
+          88,
+          106,
+          72,
+          319,
+          111,
+          74,
+          122,
+          28,
+          25
+        ],
+        [
+          38,
+          25,
+          74,
+          319,
+          125,
+          206,
+          37,
+          21,
+          67,
+          88
+        ],
+        [
+          58,
+          51,
+          192,
+          223,
+          91,
+          201,
+          27,
+          67,
+          71,
+          19
+        ],
+        [
+          35,
+          44,
+          182,
+          283,
+          126,
+          237,
+          16,
+          23,
+          27,
+          27
+        ],
+        [
+          26,
+          35,
+          207,
+          345,
+          72,
+          181,
+          28,
+          36,
+          49,
+          21
+        ],
+        [
+          67,
+          16,
+          101,
+          242,
+          105,
+          347,
+          7,
+          74,
+          37,
+          4
+        ],
+        [
+          26,
+          207,
+          179,
+          212,
+          107,
+          128,
+          47,
+          38,
+          32,
+          24
+        ],
+        [
+          12,
+          93,
+          59,
+          95,
+          209,
+          12,
+          247,
+          21,
+          26,
+          226
+        ],
+        [
+          7,
+          240,
+          50,
+          56,
+          278,
+          66,
+          108,
+          128,
+          33,
+          34
+        ]
+      ],
+      "largest_svm_vs_cluster_disagreements": [
+        {
+          "class": "ship",
+          "svm_acc": 0.541,
+          "dominant_cluster_fraction": 0.247,
+          "gap_svm_minus_cluster": 0.29400000000000004
+        },
+        {
+          "class": "automobile",
+          "svm_acc": 0.529,
+          "dominant_cluster_fraction": 0.319,
+          "gap_svm_minus_cluster": 0.21000000000000002
+        },
+        {
+          "class": "horse",
+          "svm_acc": 0.394,
+          "dominant_cluster_fraction": 0.212,
+          "gap_svm_minus_cluster": 0.18200000000000002
+        }
+      ]
+    }
+  }
+}

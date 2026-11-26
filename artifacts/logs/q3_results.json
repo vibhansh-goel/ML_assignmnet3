@@ -1,0 +1,35 @@
+{
+  "q3a_bottlenecks": {
+    "32": {
+      "latent_dim": 32,
+      "params": 464227,
+      "val_mse": 0.012154039255777994
+    },
+    "128": {
+      "latent_dim": 128,
+      "params": 857539,
+      "val_mse": 0.008156280438105266
+    },
+    "512": {
+      "latent_dim": 512,
+      "params": 2430787,
+      "val_mse": 0.006818607171376547
+    }
+  },
+  "q3a_selected_dim": 512,
+  "q3a_selected_test_mse": 0.006839768509070078,
+  "q3b_denoising_and_cls": {
+    "clean_test_acc": 0.681,
+    "noisy_test_acc": 0.1982,
+    "clean_ae_recon_test_acc": 0.2727,
+    "dae_recon_test_acc": 0.2568,
+    "dae_val_mse": 0.010209401988983154,
+    "dae_test_mse": 0.010285813611745834
+  },
+  "q3c_linear_probe_test_acc": {
+    "clean_ae_32": 0.3473,
+    "clean_ae_128": 0.3864,
+    "clean_ae_512": 0.4046,
+    "dae_512": 0.406
+  }
+}
